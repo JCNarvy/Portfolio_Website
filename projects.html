@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects — Carlos Narvaez | Embedded Systems Engineer, Toronto</title>
-  <meta name="description" content="Thirteen embedded systems projects by Carlos Narvaez: lunar rover electronics, mmWave collision avoidance, moisture-sensing fleets, wearable PCBs, telescope instrumentation, and veterinary EKG systems, all documented with real photos.">
+  <meta name="description" content="Fourteen embedded systems projects by Carlos Narvaez: lunar rover electronics, IoT moisture prototypes, mmWave collision avoidance, moisture-sensing fleets, wearable PCBs, telescope instrumentation, and veterinary EKG systems, all documented with real photos.">
   <meta name="author" content="Carlos Narvaez">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="stylesheet" href="css/style.css">
@@ -37,7 +37,7 @@
 <header class="page-hero">
   <div class="container">
     <div class="section-kicker">portfolio — 2014 to today</div>
-    <h1>Thirteen projects, one habit: shipping working hardware.</h1>
+    <h1>Fourteen projects, one habit: shipping working hardware.</h1>
     <p>
       Every entry below is a real system I designed, built, debugged, or repaired, documented with photos
       from the bench, the lab, and the field. Newest first. Use the filters to browse by discipline.
@@ -56,7 +56,36 @@
     <button class="chip" data-filter="robotics">Robotics &amp; Autonomous</button>
   </div>
 
-  <!-- 1. Pebble -->
+  <!-- 1. IoT Moisture Prototype -->
+  <article class="project reveal" id="iot-moisture" data-cats="hardware firmware instrumentation">
+    <div class="project-head">
+      <h2>Accelerated Development of an IoT Moisture Sensing Prototype</h2>
+      <span class="project-meta">Sep 2026 — Present</span>
+    </div>
+    <div class="project-company">Robbie Insurtech</div>
+    <p>
+      I designed, developed, and integrated a functional proof of concept for a Bluetooth-enabled moisture
+      measurement system in a single day. The goal was to bring moisture-sensing capabilities into Robbie
+      Insurtech's existing IoT hardware ecosystem and demonstrate the technical feasibility of the proposed
+      solution.
+    </p>
+    <p>
+      The prototype was built specifically for an investor-facing demonstration. Under an accelerated
+      timeline, it showcased the potential for product innovation, hardware interoperability, and future
+      system expansion, with an ESP32 reading the sensor over I²C and displaying live moisture readings while
+      streaming them over Bluetooth.
+    </p>
+    <div class="tags"><span class="tag">ESP32</span><span class="tag">KiCad</span><span class="tag">I2C</span><span class="tag">Bluetooth</span><span class="tag">Rapid Prototyping</span><span class="tag">BOM Management</span></div>
+    <div class="gallery">
+      <a href="assets/img/projects/iot-moisture/investor-demo-prototype.jpg"><img src="assets/img/projects/iot-moisture/investor-demo-prototype-thumb.jpg" alt="Holding up the finished Bluetooth moisture sensing prototype with a live reading on its display."></a>
+      <a href="assets/img/projects/iot-moisture/bluetooth-moisture-prototype.jpg"><img src="assets/img/projects/iot-moisture/bluetooth-moisture-prototype-thumb.jpg" alt="Close-up of the IoT moisture prototype showing an 11.25% moisture reading on the display."></a>
+      <a href="assets/img/projects/iot-moisture/team-at-workbench.jpg"><img src="assets/img/projects/iot-moisture/team-at-workbench-thumb.jpg" alt="The team at the workbench during the one-day prototype build."></a>
+      <a href="assets/img/projects/iot-moisture/rapid-prototyping-session.jpg"><img src="assets/img/projects/iot-moisture/rapid-prototyping-session-thumb.jpg" alt="Rapid prototyping session with tools, components, and firmware development in progress."></a>
+      <a href="assets/img/projects/iot-moisture/development-bench.jpg"><img src="assets/img/projects/iot-moisture/development-bench-thumb.jpg" alt="Development bench with the prototype electronics, wiring, and soldering station."></a>
+    </div>
+  </article>
+
+  <!-- 2. Pebble -->
   <article class="project reveal" id="pebble" data-cats="robotics hardware firmware">
     <div class="project-head">
       <h2>Project Pebble — Autonomous Lunar Mining Rover</h2>
@@ -81,7 +110,7 @@
     </div>
   </article>
 
-  <!-- 2. Peltier -->
+  <!-- 3. Peltier -->
   <article class="project reveal" id="peltier" data-cats="hardware firmware">
     <div class="project-head">
       <h2>Peltier Controller for Water Cooling</h2>
@@ -111,7 +140,7 @@
     </div>
   </article>
 
-  <!-- 3. Robbie 3.0 -->
+  <!-- 4. Robbie 3.0 -->
   <article class="project reveal" id="robbie3" data-cats="hardware firmware instrumentation">
     <div class="project-head">
       <h2>Robbie 3.0 — Fleet Electronics Upgrade</h2>
@@ -142,7 +171,7 @@
     </div>
   </article>
 
-  <!-- 4. D4D -->
+  <!-- 5. D4D -->
   <article class="project reveal" id="d4d" data-cats="firmware instrumentation hardware">
     <div class="project-head">
       <h2>D4D Moisture Sensor — Firmware Development &amp; Troubleshooting</h2>
@@ -180,7 +209,7 @@
     </div>
   </article>
 
-  <!-- 5. Wearable -->
+  <!-- 6. Wearable -->
   <article class="project reveal" id="wearable" data-cats="hardware bioelectronics firmware">
     <div class="project-head">
       <h2>Multi-Module PCB for a Wearable Device</h2>
@@ -203,7 +232,7 @@
     </div>
   </article>
 
-  <!-- 6. Moisture tester -->
+  <!-- 7. Moisture tester -->
   <article class="project reveal" id="moisture-tester" data-cats="instrumentation firmware">
     <div class="project-head">
       <h2>Moisture Sensor Tester &amp; Data Logger for Real-World Conditions</h2>
@@ -240,7 +269,7 @@
     </div>
   </article>
 
-  <!-- 7. CLI STM32 -->
+  <!-- 8. CLI STM32 -->
   <article class="project reveal" id="cli-stm32" data-cats="firmware">
     <div class="project-head">
       <h2>Command Line Interface for Embedded C on STM32 MCUs</h2>
@@ -260,7 +289,7 @@
     </div>
   </article>
 
-  <!-- 8. CAS -->
+  <!-- 9. CAS -->
   <article class="project reveal" id="cas" data-cats="robotics instrumentation firmware">
     <div class="project-head">
       <h2>Collision Avoidance System (CAS) for Racing Cars</h2>
@@ -292,7 +321,7 @@
     </div>
   </article>
 
-  <!-- 9. TRIAXYS -->
+  <!-- 10. TRIAXYS -->
   <article class="project reveal" id="triaxys" data-cats="firmware instrumentation">
     <div class="project-head">
       <h2>TRIAXYS Wave Sensor Simulator Firmware</h2>
@@ -314,7 +343,7 @@
     </div>
   </article>
 
-  <!-- 10. CLI C++ -->
+  <!-- 11. CLI C++ -->
   <article class="project reveal" id="cli-cpp" data-cats="firmware">
     <div class="project-head">
       <h2>Command Line Interface (CLI) Library for C++ Microcontrollers</h2>
@@ -341,7 +370,7 @@
     </div>
   </article>
 
-  <!-- 11. Maritime logger -->
+  <!-- 12. Maritime logger -->
   <article class="project reveal" id="maritime-logger" data-cats="instrumentation hardware">
     <div class="project-head">
       <h2>Data Logger Prototype for Maritime Deep-Sensing</h2>
@@ -363,7 +392,7 @@
     </div>
   </article>
 
-  <!-- 12. Telescope -->
+  <!-- 13. Telescope -->
   <article class="project reveal" id="telescope" data-cats="instrumentation firmware">
     <img class="project-logo" src="assets/img/edu/ia-unam.jpg" alt="UNAM Institute of Astronomy emblem" style="float: right; margin-left: 14px;">
     <div class="project-head">
@@ -390,7 +419,7 @@
     </div>
   </article>
 
-  <!-- 13. EKG -->
+  <!-- 14. EKG -->
   <article class="project reveal" id="ekg" data-cats="bioelectronics hardware firmware">
     <div class="project-head">
       <h2>Reliable, Low-Power EKG System for Veterinary Use</h2>

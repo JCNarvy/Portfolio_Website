@@ -1,3 +1,16 @@
+Project name:Accelerated Development of an IoT Moisture Sensing Prototype
+
+Company:Robbie Insurtech
+
+Date: Sep 2026 - Present
+
+Info:Designed, developed, and integrated a functional proof of concept for a Bluetooth-enabled moisture measurement system within a single day.
+
+The project focused on integrating moisture-sensing capabilities into Robbie Insurtech’s existing IoT hardware ecosystem, demonstrating the technical feasibility of the proposed solution.
+
+The prototype was developed specifically for an investor-facing demonstration, showcasing the potential for product innovation, hardware interoperability, and future system expansion under an accelerated development timeline.
+Skills: ESP32, KiCad, i2c, Bill of Materials (BOM) Management
+
 Project name:Project Pebble
 
 Company:Moon Trades
